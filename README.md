@@ -1,32 +1,18 @@
 > Design is not just what it looks like and feels like. Design is how it **works**.  
 
-I am less interested in the various ways you can orient typography & layout, and more interested in navigation hierarchies (or lack thereof), gestures, transitions, and UI view architectures.
-
-Many of these may not be as flashy as you might expect, there aren't any floating cards, grids, or design systems.
-
-My focus with UI engineering is more about the code that drives how you interface with something. With transitions, animations, gestures, and flow creating a cohesive experience that feels natural for the user.
-
-The code driving these prototypes is far more important than what you might see, in the same way the iPhone X gesture system might seem like a simple drag up, but involves more than just a gesture
-
-
-
-
+I am less interested in the various ways you can orient typography & layout, and more interested in navigation hierarchies (or lack thereof), gestures, transitions, and UI view architectures that reduce input and compell a sense of implicit intention rather than explicit. Basically, all input is error.
 
 ## Auxiliary Gesture
 <video src="https://github.com/user-attachments/assets/ef26156b-a323-4729-a58c-db0da99c2416" controls="controls"></video>
 
-Presents a fluid, native, auxiliary view attached to a ContextMenu preview. I built this out of frustration mainly, because I could not figure out why no application existed that utilized a native Swift context menu while presenting something like the iMessage tapback view. My approach uses the actual native CxtMenu UI component, spring, friction and all, while hooking into the layered gesture control to continue selecting a button in the Auxiliary View without having to lift a finger. Tap, Hold, Drag while retaining the feel of native fluidity. 
-
-DominicGo has a really great open source package that allows you to hook into the UIContextMenu presenter delegate and attach a view to a leading or trailing edge. I tweaked it a bit to allow more customization with margin controls from the edges of the screen. 
+Presents a fluid, native, auxiliary view attached to a ContextMenu preview. I built this out of frustration mainly, AFAIK no application existed that utilized a native Swift context menu while presenting something like the iMessage tapback view. The approach uses the actual native CTXMenu UI component, spring, friction and all, while hooking into the layered gesture control to continue selecting a button in the Auxiliary View without having to lift a finger.
 
 ---
 
-
-## iOS 18 Photos
+## Lemonade
 <video src="https://github.com/user-attachments/assets/f53e7b3f-450f-4742-a950-6734b23ea654" controls="controls"></video>
 
-Internally known as "LemonadeView", this was Apple’s first attempt at removing the  
-idea of traditional tabs. Built using UIKit and SwiftUI, it relies on nested  
+Attempt at removing the idea of traditional tabs. Built using UIKit and SwiftUI, it relies on nested  
 ScrollViews, something Apple’s HIG usually discourages.
 
 - Allow smooth scrolling into a nested ScrollView from an outer ScrollView while  
@@ -35,30 +21,14 @@ ScrollViews, something Apple’s HIG usually discourages.
 - Coordinate locking and unlocking scroll offset's based on a single gesture.  
 - & Many other edge cases.
 
-This was probably the most difficult thing to build and at the same time the most  
-compelling. By crafting a clever way for scrolling to go infinitely in either  
-direction while still having designated break points via bounce, you get the "feel"  
-of segmentation within an app, without the abrupt context switching of traditional  
-tabs.
+Really tricky to build, coordinating between two ScrollViews across UIKit
+& SwiftUI requires much foresight.
 
-I also see a place for this type of interface as the perfect foundation for a more  
-idealistic chat interface. Sidebar's feel archaic and antithetical to the primary  
-goal of a chatbot, which is to make the user feel as if they are having a long  
-standing conversation with something intelligent.
-
-To quote someone from OpenAI
-
-> Most people do not even know the sidebar exists.
-
-When you have a conversation with a person, you are never "opening a new tab" when  
-you want to shift the topic to something else. Ideas naturally ebb and flow as the  
-conversation evolves. Context switching is natural when going human <->  
-human, and should feel as such going human <-> machine. You can imagine an
-effortless gesture dragging down to reveal past conversations rendered as custom
-views.
-
-The challenge of knowing when to "refresh" context should be handled by the model  
-itself in most cases.
+Also see a place for this type of interface as the perfect foundation for a more  
+idealistic chatbot interface. Not fond of sidebar's or tab bar's in general. When
+you have a conversation in a typical messaging app you do not "switch" topics by
+creating a new group chat. If you would like to use this to build something like
+that feel free to tag me if you do. Current chat app's are an eyesore.
 
 ---
 
