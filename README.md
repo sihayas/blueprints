@@ -1,7 +1,5 @@
 > Design is not just what it looks like and feels like. Design is how it **works**.  
 
-I am less interested in the various ways you can orient typography & layout, and more interested in navigation hierarchies (or lack thereof), gestures, transitions, and UI view architectures that reduce input and compell a sense of implicit intention rather than explicit. Basically, all input is error.
-
 ## Auxiliary Gesture
 <video src="https://github.com/user-attachments/assets/ef26156b-a323-4729-a58c-db0da99c2416" controls="controls"></video>
 
