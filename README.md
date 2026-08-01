@@ -1,4 +1,9 @@
-> Design is not just what it looks like and feels like. Design is how it **works**.  
+> Design is not just what it looks like and feels like. Design is how it **works**.
+
+## Matic Design Challenge
+Created as a design engineering assesment for https://maticrobots.com ~ Please use the Wave branch for the more fun version.
+
+https://github.com/user-attachments/assets/919e6767-f355-4451-b693-d5e4a57f5b43
 
 ## Auxiliary Gesture
 <video src="https://github.com/user-attachments/assets/ef26156b-a323-4729-a58c-db0da99c2416" controls="controls"></video>
